@@ -1,2 +1,3 @@
 # MySQL_World_Layoff-Exploratory-Analysis
-A MySQL‑based analysis of major company layoffs, highlighting which firms recorded the highest job cuts, industry‑level trends, and year‑over‑year patterns. Includes cleaned datasets, ranking queries, and insights built in DBeaver for clear, data‑driven storytelling.
+This project explores global layoff trends using MySQL and DBeaver. It highlights companies with the highest job cuts, compares industry-level impacts, and analyzes year-over-year patterns. Includes cleaned datasets, ranking logic, and reproducible SQL scripts for data-driven storytelling.
+
